@@ -1,0 +1,5 @@
+node_modules/
+Price-Unit-Guard.html
+playwright-report/
+test-results/
+.env*
